@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta name="robots" content="noindex, nofollow">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>malikjan – Authentic Restaurant in Belgaum</title>
+    <meta name="description" content="Experience the finest dining at malikjan, a premier restaurant in Belgaum offering delicious cuisine, warm hospitality, and unforgettable moments.">
+    <meta property="og:title" content="malikjan – Authentic Restaurant in Belgaum">
+    <meta property="og:description" content="Experience the finest dining at malikjan, a premier restaurant in Belgaum offering delicious cuisine, warm hospitality, and unforgettable moments.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="#">
+    <meta property="og:image" content="https://source.unsplash.com/1200x630/?Restaurant,food">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        *{margin:0;padding:0;box-sizing:border-box;}
+        body{font-family:'Montserrat',sans-serif;background:#fafafa;color:#333;scroll-behavior:smooth;}
+        a{color:inherit;text-decoration:none;}
+        header{position:fixed;top:0;left:0;width:100%;background:rgba(255,255,255,0.9);box-shadow:0 2px 5px rgba(0,0,0,0.1);z-index:1000;}
+        nav{display:flex;justify-content:center;gap:2rem;padding:1rem;}
+        nav a{font-weight:600;color:#444;transition:color .3s;}
+        nav a:hover{color:#d35400;}
+        .hero{height:100vh;display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,#d35400,#e67e22);color:#fff;position:relative;overflow:hidden;}
+        .hero::after{content:'';position:absolute;bottom:0;left:0;width:100%;height:30%;background:linear-gradient(to top,#fff,transparent);}
+        .hero h1{font-size:3rem;text-align:center;max-width:90%;animation:fadeIn 2s ease forwards;}
+        @keyframes fadeIn{0%{opacity:0;transform:translateY(30px);}100%{opacity:1;transform:translateY(0);}}
+        section{padding:4rem 2rem;}
+        .about,.services,.testimonials,.gallery,.contact{max-width:1200px;margin:auto;}
+        .about{display:flex;flex-wrap:wrap;gap:2rem;align-items:center;}
+        .about img{flex:1 1 400px;border-radius:10px;box-shadow:0 4px 15px rgba(0,0,0,0.2);}
+        .about div{flex:1 1 400px;}
+        .about h2{font-size:2.5rem;color:#d35400;margin-bottom:1rem;}
+        .services h2,.testimonials h2,.gallery h2,.contact h2{font-size:2.2rem;color:#d35400;margin-bottom:2rem;text-align:center;}
+        .service-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:2rem;}
+        .service-item{background:#fff;padding:2rem;border-radius:10px;box-shadow:0 2px 10px rgba(0,0,0,0.1);text-align:center;transition:transform .3s;}
+        .service-item:hover{transform:translateY(-5px);}
+        .service-item i{font-size:3rem;color:#d35400;margin-bottom:.5rem;}
+        .testimonials .carousel{position:relative;overflow:hidden;height:200px;}
+        .testimonial{position:absolute;width:100%;opacity:0;transition:opacity .5s;}
+        .testimonial.active{opacity:1;}
+        .testimonial p{font-style:italic;margin-bottom:.5rem;}
+        .testimonial h4{font-weight:600;color:#d35400;}
+        .gallery-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1rem;}
+        .gallery-grid img{width:100%;border-radius:8px;box-shadow:0 2px 8px rgba(0,0,0,0.1);}
+        .contact form{display:flex;flex-direction:column;gap:1rem;max-width:600px;margin:auto;}
+        .contact input,.contact textarea{padding:0.8rem;border:1px solid #ccc;border-radius:5px;width:100%;}
+        .contact button{padding:0.8rem;background:#d35400;color:#fff;border:none;border-radius:5px;cursor:pointer;transition:background .3s;}
+        .contact button:hover{background:#e67e22;}
+        .map{width:100%;height:400px;background:#eaeaea;border-radius:10px;overflow:hidden;box-shadow:0 2px 10px rgba(0,0,0,0.1);}
+        footer{background:#2c3e50;color:#fff;padding:2rem 1rem;text-align:center;}
+        .social-links a{margin:0 .5rem;color:#fff;font-size:1.5rem;transition:color .3s;}
+        .social-links a:hover{color:#d35400;}
+        .whatsapp-float{position:fixed;bottom:20px;right:20px;background:#25d366;color:#fff;width:56px;height:56px;border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 12px rgba(0,0,0,0.3);z-index:1000;}
+        .whatsapp-float:hover{background:#1ebe5d;}
+        @media(max-width:768px){
+            .hero h1{font-size:2rem;}
+            nav{gap:1rem;}
+            .about{flex-direction:column;}
+        }
+    </style>
+</head>
+<body>
+  <div class="zerotouch-demo-banner" style="background: linear-gradient(90deg, #1e293b 0%, #0f172a 100%); color: #f8fafc; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; padding: 12px 24px; text-align: center; font-size: 14px; font-weight: 500; display: flex; align-items: center; justify-content: center; gap: 8px; border-bottom: 2px solid #3b82f6; position: relative; z-index: 999999; box-sizing: border-box; line-height: 1.5;">
+    <span style="font-size: 16px;">💡</span>
+    <span>This is a <strong>free interactive demo website</strong> built automatically for <strong>malikjan</strong>. This is not the official website of this business.</span>
+  </div>
+
+    <header>
+        <nav>
+            <a href="#hero">Home</a>
+            <a href="#about">About</a>
+            <a href="#services">Menu</a>
+            <a href="#testimonials">Reviews</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <section id="hero" class="hero">
+        <h1>Welcome to malikjan – Taste the Tradition of Belgaum</h1>
+    </section>
+
+    <section id="about" class="about">
+        <img src="https://source.unsplash.com/800x600/?Restaurant,interior" loading="lazy" alt="Restaurant interior">
+        <div>
+            <h2>About malikjan</h2>
+            <p>At malikjan we blend authentic flavors with a warm ambience, offering a delightful dining experience for families and friends in the heart of Belgaum. Our dedicated chefs craft each dish with fresh, locally sourced ingredients, ensuring every bite tells a story of tradition and passion.</p>
+        </div>
+    </section>
+
+    <section id="services" class="services">
+        <h2>Our Signature Dishes</h2>
+        <div class="service-grid">
+            <div class="service-item">
+                <i>🍛</i>
+                <h3>Traditional Thali</h3>
+                <p>A wholesome platter of rice, curries, rotis and sweet dessert.</p>
+            </div>
+            <div class="service-item">
+                <i>🥘</i>
+                <h3>Spicy Biryani</h3>
+                <p>Fragrant basmati rice layered with tender meat and aromatic spices.</p>
+            </div>
+            <div class="service-item">
+                <i>🥗</i>
+                <h3>Fresh Salad Bar</h3>
+                <p>Crisp greens, seasonal veggies and house-made dressings.</p>
+            </div>
+            <div class="service-item">
+                <i>🍨</i>
+                <h3>Homemade Desserts</h4>
+                <p>Delicious sweets made daily, from gulab jamun to seasonal fruit chaats.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="testimonials" class="testimonials">
+        <h2>What Our Guests Say</h2>
+        <div class="carousel">
+            <div class="testimonial active">
+                <p>"The food here is simply outstanding. The ambience makes every visit special."</p>
+                <h4>— Riya S.</h4>
+            </div>
+            <div class="testimonial">
+                <p>"Excellent service and authentic flavors. Highly recommend the biryani!"</p>
+                <h4>— Ajay K.</h4>
+            </div>
+            <div class="testimonial">
+                <p>"A perfect place for family gatherings. The staff makes you feel at home."</p>
+                <h4>— Priya M.</h4>
+            </div>
+        </div>
+    </section>
+
+    <section id="gallery" class="gallery">
+        <h2>Gallery</h2>
+        <div class="gallery-grid">
+            <img src="https://source.unsplash.com/800x600/?Restaurant,dish" loading="lazy" alt="Dish">
+            <img src="https://source.unsplash.com/800x600/?Restaurant,table" loading="lazy" alt="Dining table">
+            <img src="https://source.unsplash.com/800x600/?Restaurant,chef" loading="lazy" alt="Chef">
+            <img src="https://source.unsplash.com/800x600/?Restaurant,interior" loading="lazy" alt="Interior">
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <h2>Contact Us</h2>
+        <form id="contactForm">
+            <input type="text" name="name" placeholder="Your Name" required>
+            <input type="email" name="email" placeholder="Your Email" required>
+            <input type="tel" name="phone" placeholder="Phone Number" required>
+            <textarea name="message" rows="4" placeholder="Your Message" required></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+        <div class="map" id="map">
+            <!-- Google Maps placeholder -->
+        </div>
+        <p style="text-align:center;margin-top:1rem;">Phone: <a href="tel:07406839869">07406839869</a> | Email: <a href="mailto:Malikjanattar7866@gmail.com">Malikjanattar7866@gmail.com</a></p>
+    </section>
+
+    <footer>
+        <p>&copy; <span id="year"></span> Belgaum malikjan</p>
+        <div class="social-links">
+            <a href="#" aria-label="Facebook">📘</a>
+            <a href="#" aria-label="Instagram">📸</a>
+            <a href="#" aria-label="Twitter">🐦</a>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/07406839869" class="whatsapp-float" aria-label="WhatsApp">
+        <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M20.52 3.48A11.82 11.82 0 0012 0C5.37 0 0 5.37 0 12c0 2.12.55 4.13 1.51 5.86L0 24l6.29-1.64A11.94 11.94 0 0012 24c6.63 0 12-5.37 12-12 0-3.2-1.25-6.12-3.48-8.52zM12 22.1a9.9 9.9 0 01-5.25-1.48l-.38-.23-3.73 1 1-3.63-.25-.4A9.9 9.9 0 012.1 12c0-5.46 4.44-9.9 9.9-9.9s9.9 4.44 9.9 9.9-4.44 9.9-9.9 9.9zm5.43-7.35c-.3-.15-1.77-.88-2.04-.98-.27-.1-.47-.15-.67.15-.2.3-.77.98-.94 1.18-.17.2-.35.23-.65.08-.3-.15-1.27-.46-2.42-1.47-.9-.8-1.5-1.78-1.68-2.08-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.53.15-.18.2-.3.3-.5.1-.2.05-.38-.03-.53-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.5-.17 0-.38-.02-.58-.02-.2 0-.53.07-.81.38-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.2 5.08 4.48.71.31 1.27.5 1.71.64.71.23 1.36.2 1.87.12.57-.09 1.77-.72 2.02-1.42.25-.7.25-1.3.17-1.42-.08-.12-.3-.2-.63-.35z"/></svg>
+    </a>
+
+    <script>
+        // Set current year
+        document.getElementById('year').textContent = new Date().getFullYear();
+
+        // Testimonials carousel
+        const testimonials = document.querySelectorAll('.testimonial');
+        let current = 0;
+        setInterval(() => {
+            testimonials[current].classList.remove('active');
+            current = (current + 1) % testimonials.length;
+            testimonials[current].classList.add('active');
+        }, 5000);
+
+        // Contact form (dummy handling)
+        document.getElementById('contactForm').addEventListener('submit', e => {
+            e.preventDefault();
+            alert('Thank you for reaching out! We will get back to you soon.');
+            e.target.reset();
+        });
+
+        // Google Maps placeholder (you can replace src with actual embed URL)
+        const mapDiv = document.getElementById('map');
+        const iframe = document.createElement('iframe');
+        iframe.src = 'https://www.google.com/maps/embed/v1/place?key=YOUR_API_KEY&q=Belgaum,India';
+        iframe.style.border = '0';
+        iframe.width = '100%';
+        iframe.height = '100%';
+        iframe.allowFullscreen = true;
+        mapDiv.appendChild(iframe);
+    </script>
+</body>
+</html>
